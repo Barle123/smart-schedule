@@ -102,7 +102,7 @@ def poll(state, cfg, manual, now, *, list_posts=scan, fetch=download, recognize=
     days = [compose(d,cfg,records,manual) for d in sorted(dates)]
     # Hash only present/future corrections, independent of the polling heartbeat.
     signature = hashlib.sha256(json.dumps([d for d in days if d["adjusted"] and iso(d["date"])>=today],sort_keys=True).encode()).hexdigest()
-    return {"version":1,"group":cfg["group"],"timezone":cfg["timezone"],"channel":URL,
+    return {"display_source":records[-1].get("source") if records else None, "display_date":records[-1]["date"] if records else today.isoformat(), "version":1,"group":cfg["group"],"timezone":cfg["timezone"],"channel":URL,
             "checked_at":checked,"last_contact":checked if telegram_ok else state.get("last_contact"),
             "status":status,"errors":errors,"review":issues,"revision":signature,"days":days,
             "photos":{v["source"]:v["photos"] for v in known.values() if v.get("photos")}}

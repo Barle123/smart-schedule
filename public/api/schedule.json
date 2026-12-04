@@ -1,14 +1,18 @@
 {
+  "display_source": "https://t.me/replacements_xpk/895",
+  "display_date": "2026-12-07",
   "version": 1,
   "group": "ПІ-262",
   "timezone": "Europe/Kyiv",
   "channel": "https://t.me/replacements_xpk",
-  "checked_at": "2026-12-04T12:09:19+00:00",
-  "last_contact": "2026-12-04T12:09:19+00:00",
-  "status": "ok",
-  "errors": [],
+  "checked_at": "2026-12-04T17:40:25+00:00",
+  "last_contact": "2026-12-04T14:27:44+00:00",
+  "status": "unavailable",
+  "errors": [
+    "Telegram: The read operation timed out"
+  ],
   "review": [],
-  "revision": "ff060d54e3c518e1a639344dcd7799685760e33a59757b133602924796184ebc",
+  "revision": "9bbc56fb4e60c13945b81c0351292d04c6e0801c976cb5a45955a4a739c1ebf3",
   "days": [
     {
       "date": "2026-11-27",
@@ -333,26 +337,28 @@
         },
         {
           "subject": "Інформатика",
-          "teacher": "Соломко Л.А. / Стецюк П.П.",
-          "room": "111 / 247",
-          "kind": "base",
+          "teacher": "Соломко",
+          "room": "243а",
+          "kind": "changed",
           "number": 3,
           "start": "11:50",
           "end": "13:10"
         },
         {
           "subject": "Фізична культура",
-          "teacher": "Бельський А.В.",
-          "room": "",
-          "kind": "base",
+          "teacher": "Бурковська",
+          "room": "144а",
+          "kind": "changed",
           "number": 4,
           "start": "13:20",
           "end": "14:40"
         }
       ],
-      "sources": [],
+      "sources": [
+        "https://t.me/replacements_xpk/895"
+      ],
       "notes": [],
-      "adjusted": false,
+      "adjusted": true,
       "teaching": true,
       "end": "14:40"
     },
@@ -1407,6 +1413,10 @@
     "https://t.me/replacements_xpk/893": [
       "https://t.me/replacements_xpk/893?single",
       "https://t.me/replacements_xpk/894?single"
+    ],
+    "https://t.me/replacements_xpk/895": [
+      "https://t.me/replacements_xpk/895?single",
+      "https://t.me/replacements_xpk/896?single"
     ]
   }
 }

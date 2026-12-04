@@ -7,9 +7,12 @@ const pretty=(key,options)=>new Date(key+"T12:00:00Z").toLocaleDateString("uk-UA
 const shift=(key,n)=>new Date(Date.parse(key+"T12:00:00Z")+n*86400000).toISOString().slice(0,10);
 function node(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;}
 let data,selected=fmt.format(new Date()).slice(0,10),failed=false;
+let lastPublication;
 function render(){
   if(!data)return;
   const now=fmt.format(new Date()),today=now.slice(0,10),time=now.slice(-5);
+  const publication=[data.display_source,data.display_date].join("|");
+  if(data.display_date && publication!==lastPublication){selected=data.display_date;lastPublication=publication;}
   const d=data.days.find(x=>x.date===selected);
   const stale=Date.now()-Date.parse(data.checked_at)>30*60000;
   $("status").textContent=failed?"Не вдалося оновити · збережені дані":data.status==="review"?"Потрібна звірка OCR":data.status==="unavailable"?"Перевірка не вдалася":stale?"Дані застаріли":"Telegram перевірено";

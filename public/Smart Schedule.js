@@ -106,17 +106,17 @@ async function run() {
   try {
     if(!/^https:\/\/\S+$/i.test(api)) throw Error("Запустіть скрипт у Scriptable і вставте HTTPS-адресу JSON.");
     const {data,offline}=await getData(fm,dir,api,prefs.notify);
-    const now=new Date(),local=clockAt(now),day=data.days.find(d=>d.date===local.date);
+    const now=new Date(),local=clockAt(now),day=data.days.find(d=>d.date===(data.display_date||local.date));
     if(!day) throw Error("Збережений розклад закінчився. Оновіть дані.");
     const nextDay=data.days.find(d=>d.date>day.date && d.teaching);
-    const {current,next,remaining,until}=timeline(day,local.minute);
+    const {current,next,remaining,until}=day.date===local.date?timeline(day,local.minute):{};
     const stale=(now-Date.parse(data.checked_at))>30*60000;
     const status=offline?"Офлайн · кеш":data.status==="unavailable"?"Помилка перевірки":data.status==="review"?"Потрібна звірка":stale?"Дані застаріли":day.adjusted?"Є зміни":"Основний розклад";
     const header=line();label(header,data.group,large?21:16,c.text,true);header.addSpacer();
     label(header,dayLabel(day.date)+" · "+day.parity,large?12:10,c.muted);
     w.addSpacer(large?7:2);
     const summary=line();
-    label(summary,current?"Зараз №"+current.number+" · ще "+remaining+" хв":next?"Далі №"+next.number+" · через "+until+" хв":day.teaching?(day.lessons.some(r=>r.kind!=="cancelled" && !r.start)?"Час уточнюється":"Пари завершено"):"Занять немає",large?14:11,current?c.green:c.blue,true);
+    label(summary,day.date!==local.date?"Розклад за останніми замінами":current?"Зараз №"+current.number+" · ще "+remaining+" хв":next?"Далі №"+next.number+" · через "+until+" хв":day.teaching?(day.lessons.some(r=>r.kind!=="cancelled" && !r.start)?"Час уточнюється":"Пари завершено"):"Занять немає",large?14:11,current?c.green:c.blue,true);
     if(current && next) {summary.addSpacer();label(summary,"Далі №"+next.number+" · "+until+" хв",large?12:10,c.blue);}
     if(current) {
       const dc=new DrawContext();dc.size=new Size(300,3);dc.opaque=false;
@@ -127,7 +127,7 @@ async function run() {
     const max=large?7:4, rows=day.lessons;
     const first=Math.max(0,Math.min(rows.length-max,rows.findIndex(r=>r===current || r===next)));
     function lesson(r,preview=false) {
-      const row=line(), cancel=r.kind==="cancelled", past=!preview && r.end && minute(r.end)<=local.minute;
+      const row=line(), cancel=r.kind==="cancelled", past=!preview && (day.date<local.date || day.date===local.date && r.end && minute(r.end)<=local.minute);
       const tone=cancel?c.quiet:r===current?c.green:r===next?c.blue:past?c.quiet:c.text;
       if(large) w.addSpacer(3);
       label(row,(r.kind!=="base"?"• ":"")+r.number,large?13:10,r.kind!=="base"?c.orange:tone,true);
