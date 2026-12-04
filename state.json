@@ -1,0 +1,35 @@
+{
+  "cursor": 893,
+  "posts": {
+    "893": {
+      "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
+      "source": "https://t.me/replacements_xpk/893",
+      "posted": "2026-12-03T13:42:25+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/893?single",
+        "https://t.me/replacements_xpk/894?single"
+      ],
+      "record": {
+        "date": "2026-12-04",
+        "lessons": {
+          "4": {
+            "cancel": true
+          }
+        },
+        "full": true,
+        "source": "https://t.me/replacements_xpk/893",
+        "parity": "чисельник",
+        "copies": [
+          {
+            "to": 4,
+            "from": 2,
+            "weekday": 4,
+            "parity": "чисельник"
+          }
+        ],
+        "note": "четверті пари проводяться за розкладом 2 пари четверга (чисельник)"
+      }
+    }
+  },
+  "last_contact": "2026-12-04T12:25:34+00:00"
+}
