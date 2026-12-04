@@ -121,7 +121,14 @@ def main():
     cfg["zone"] = ZoneInfo(cfg["timezone"])
     clocks(cfg["bells"])
     manual = read(ROOT/"config/manual.json")
-    state = read(args.state if args.state.exists() else ROOT/"config/seed.json")
+    seed = read(ROOT/"config/seed.json")
+    state = read(args.state) if args.state.exists() else seed
+    # Import a human-verified reading into a previously failed cached revision.
+    for key, verified in seed["posts"].items():
+        cached = state["posts"].get(key, {})
+        if (cached.get("error") and verified.get("verified") and
+                cached.get("revision") == verified["revision"]):
+            state["posts"][key] = verified.copy()
     api = poll(state,cfg,manual,datetime.now(timezone.utc),retry=args.retry)
     save(args.state,state)
     save(args.output,api)
