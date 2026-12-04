@@ -33,11 +33,16 @@ def dates_in(text):
     return days
 
 
-def group_key(text):
+def normalized_label(text):
     text = unicodedata.normalize("NFKC",text).upper().replace("|", "І")
     text = re.sub(r"[\s_.:‐‑–—-]", "", text)
     text = text.translate(str.maketrans({"I":"І", "Ї":"І", "L":"І"})).replace("П1", "ПІ")
     return re.sub(r"^PІ(?=\d)", "ПІ", text)
+
+
+def group_key(text):
+    text = normalized_label(text)
+    return re.sub(r"(^|[,;/])ПІ162(?=$|[,;/])", r"\1ПІ262", text)
 
 
 def pair_numbers(text):
@@ -188,7 +193,8 @@ def read_sheet(raw, group, context=None):
             prefix = re.sub(r"\d+$","",pieces[0])
             keys = [prefix+p if p.isdigit() and j else p for j,p in enumerate(pieces)]
             active = target in keys
-            if active and labels[i]["confidence"] < 45:
+            accepted_alias = target == "ПІ262" and normalized_label(labels[i]["text"]) == "ПІ162"
+            if active and not accepted_alias and labels[i]["confidence"] < 45:
                 raise Review(f"Низька впевненість у назві групи «{labels[i]['text']}»")
             if not active and not re.search(r"група",g,re.I):
                 # Unreadable or near-target identifiers cannot prove absence.

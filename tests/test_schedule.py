@@ -81,6 +81,9 @@ class Timetable(unittest.TestCase):
         for bad in ["31.02.2026 Вихідний","04.12.2027 Вихідний","04.12.2026 Скорочені пари","04.12.2026 Невідома вказівка"]:
             with self.subTest(bad=bad),self.assertRaises(ValueError):decode(post(1,bad),[],CFG)
         self.assertEqual(group_key("ПI – 262"),"ПІ262")
+        self.assertEqual(group_key("пі 162"),"ПІ262")
+        self.assertEqual(group_key("PI–162"),"ПІ262")
+        self.assertNotEqual(group_key("ПМ-162"),"ПІ262")
         self.assertNotEqual(group_key("ПМ-262"),"ПІ262")
         with self.assertRaises(ValueError):
             day("2026-12-04",doc(lessons={"0":{"subject":"Фізика"}}))
