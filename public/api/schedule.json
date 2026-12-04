@@ -1,0 +1,1412 @@
+{
+  "version": 1,
+  "group": "ПІ-262",
+  "timezone": "Europe/Kyiv",
+  "channel": "https://t.me/replacements_xpk",
+  "checked_at": "2026-12-04T12:09:19+00:00",
+  "last_contact": "2026-12-04T12:09:19+00:00",
+  "status": "ok",
+  "errors": [],
+  "review": [],
+  "revision": "ff060d54e3c518e1a639344dcd7799685760e33a59757b133602924796184ebc",
+  "days": [
+    {
+      "date": "2026-11-27",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Хімія",
+          "teacher": "Роїх Н.М.",
+          "room": "141а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-11-28",
+      "parity": "знаменник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-11-29",
+      "parity": "знаменник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-11-30",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "127",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Інформатика",
+          "teacher": "Соломко Л.А. / Стецюк П.П.",
+          "room": "111 / 247",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "14:40"
+    },
+    {
+      "date": "2026-12-01",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Українська мова",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Біологія",
+          "teacher": "Бондаренко О.П.",
+          "room": "142",
+          "kind": "base",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "14:40"
+    },
+    {
+      "date": "2026-12-02",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Іноземна мова",
+          "teacher": "Левандовська А.О. / Дзюбецька О.М.",
+          "room": "124а / 137а",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Біологія",
+          "teacher": "Бондаренко О.П.",
+          "room": "142",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-03",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Захист України",
+          "teacher": "Сухозанет О.П.",
+          "room": "224",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-04",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Хімія",
+          "teacher": "Роїх Н.М.",
+          "room": "141а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Захист України",
+          "teacher": "Сухозанет О.П.",
+          "room": "224",
+          "kind": "cancelled",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [
+        "https://t.me/replacements_xpk/893"
+      ],
+      "notes": [
+        "четверті пари проводяться за розкладом 2 пари четверга (чисельник)"
+      ],
+      "adjusted": true,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-05",
+      "parity": "чисельник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-12-06",
+      "parity": "чисельник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-12-07",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "127",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Інформатика",
+          "teacher": "Соломко Л.А. / Стецюк П.П.",
+          "room": "111 / 247",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "14:40"
+    },
+    {
+      "date": "2026-12-08",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Українська мова",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-09",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Іноземна мова",
+          "teacher": "Левандовська А.О. / Дзюбецька О.М.",
+          "room": "124а / 137а",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Біологія",
+          "teacher": "Бондаренко О.П.",
+          "room": "142",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-10",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Захист України",
+          "teacher": "Сухозанет О.П.",
+          "room": "224",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-11",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Хімія",
+          "teacher": "Роїх Н.М.",
+          "room": "141а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-12",
+      "parity": "знаменник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-12-13",
+      "parity": "знаменник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-12-14",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "127",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Інформатика",
+          "teacher": "Соломко Л.А. / Стецюк П.П.",
+          "room": "111 / 247",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "14:40"
+    },
+    {
+      "date": "2026-12-15",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Українська мова",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Біологія",
+          "teacher": "Бондаренко О.П.",
+          "room": "142",
+          "kind": "base",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "14:40"
+    },
+    {
+      "date": "2026-12-16",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Іноземна мова",
+          "teacher": "Левандовська А.О. / Дзюбецька О.М.",
+          "room": "124а / 137а",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Біологія",
+          "teacher": "Бондаренко О.П.",
+          "room": "142",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-17",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Захист України",
+          "teacher": "Сухозанет О.П.",
+          "room": "224",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-18",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Хімія",
+          "teacher": "Роїх Н.М.",
+          "room": "141а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-19",
+      "parity": "чисельник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-12-20",
+      "parity": "чисельник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-12-21",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "127",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Інформатика",
+          "teacher": "Соломко Л.А. / Стецюк П.П.",
+          "room": "111 / 247",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "14:40"
+    },
+    {
+      "date": "2026-12-22",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Українська мова",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-23",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Іноземна мова",
+          "teacher": "Левандовська А.О. / Дзюбецька О.М.",
+          "room": "124а / 137а",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Біологія",
+          "teacher": "Бондаренко О.П.",
+          "room": "142",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-24",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Захист України",
+          "teacher": "Сухозанет О.П.",
+          "room": "224",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-25",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Хімія",
+          "teacher": "Роїх Н.М.",
+          "room": "141а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-26",
+      "parity": "знаменник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-12-27",
+      "parity": "знаменник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2026-12-28",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "127",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Інформатика",
+          "teacher": "Соломко Л.А. / Стецюк П.П.",
+          "room": "111 / 247",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "14:40"
+    },
+    {
+      "date": "2026-12-29",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Українська мова",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Біологія",
+          "teacher": "Бондаренко О.П.",
+          "room": "142",
+          "kind": "base",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "14:40"
+    },
+    {
+      "date": "2026-12-30",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Іноземна мова",
+          "teacher": "Левандовська А.О. / Дзюбецька О.М.",
+          "room": "124а / 137а",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Біологія",
+          "teacher": "Бондаренко О.П.",
+          "room": "142",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2026-12-31",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Захист України",
+          "teacher": "Сухозанет О.П.",
+          "room": "224",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2027-01-01",
+      "parity": "чисельник",
+      "lessons": [
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Хімія",
+          "teacher": "Роїх Н.М.",
+          "room": "141а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2027-01-02",
+      "parity": "чисельник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2027-01-03",
+      "parity": "чисельник",
+      "lessons": [],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": false,
+      "end": null
+    },
+    {
+      "date": "2027-01-04",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "127",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Інформатика",
+          "teacher": "Соломко Л.А. / Стецюк П.П.",
+          "room": "111 / 247",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        },
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 4,
+          "start": "13:20",
+          "end": "14:40"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "14:40"
+    },
+    {
+      "date": "2027-01-05",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Українська мова",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Українська література",
+          "teacher": "Тарасюк В.Ф.",
+          "room": "129",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2027-01-06",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Іноземна мова",
+          "teacher": "Левандовська А.О. / Дзюбецька О.М.",
+          "room": "124а / 137а",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Біологія",
+          "teacher": "Бондаренко О.П.",
+          "room": "142",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2027-01-07",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Математика",
+          "teacher": "Миколюк М.В.",
+          "room": "132",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Захист України",
+          "teacher": "Сухозанет О.П.",
+          "room": "224",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Фізика і астрономія",
+          "teacher": "Палій Н.В.",
+          "room": "131а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    },
+    {
+      "date": "2027-01-08",
+      "parity": "знаменник",
+      "lessons": [
+        {
+          "subject": "Фізична культура",
+          "teacher": "Бельський А.В.",
+          "room": "",
+          "kind": "base",
+          "number": 1,
+          "start": "08:30",
+          "end": "09:50"
+        },
+        {
+          "subject": "Історія: Україна і світ",
+          "teacher": "Малахова Н.Б.",
+          "room": "122",
+          "kind": "base",
+          "number": 2,
+          "start": "10:00",
+          "end": "11:20"
+        },
+        {
+          "subject": "Хімія",
+          "teacher": "Роїх Н.М.",
+          "room": "141а",
+          "kind": "base",
+          "number": 3,
+          "start": "11:50",
+          "end": "13:10"
+        }
+      ],
+      "sources": [],
+      "notes": [],
+      "adjusted": false,
+      "teaching": true,
+      "end": "13:10"
+    }
+  ],
+  "photos": {
+    "https://t.me/replacements_xpk/893": [
+      "https://t.me/replacements_xpk/893?single",
+      "https://t.me/replacements_xpk/894?single"
+    ]
+  }
+}

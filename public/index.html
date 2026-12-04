@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light">
+<title>Smart Schedule · ПІ-262</title><link rel="stylesheet" href="schedule.css"><script src="schedule.js" defer></script></head>
+<body><header class="top"><div class="shell topinner"><span class="brand"><i aria-hidden="true"><b></b><b></b><b></b></i>Smart Schedule</span><a href="https://t.me/replacements_xpk">Telegram ↗</a></div></header>
+<main class="shell"><section class="hero"><div><p class="eyebrow">Розклад занять</p><h1>Група <span>ПІ-262</span></h1></div><div class="health"><strong id="status" role="status">Завантаження…</strong><small id="checked"></small></div></section>
+<div class="layout"><section class="panel primary"><div class="toolbar"><h2 id="dayTitle">Розклад дня</h2><input id="calendar" type="date" aria-label="Вибрати дату"></div><nav id="week" aria-label="Дні тижня"></nav><div id="meta"></div><div id="lessons" aria-live="polite"></div><div id="notes"></div></section>
+<aside><section class="panel upcoming"><p class="eyebrow">Наступний навчальний день</p><h2 id="nextTitle">—</h2><div id="nextList"></div></section>
+<section class="panel setup"><h2>Віджет iPhone</h2><p>Скопіюйте адресу розкладу й вставте її під час першого запуску скрипту.</p><button id="copy">Скопіювати адресу JSON</button><a href="Smart%20Schedule.js" download="Smart Schedule.js">Завантажити скрипт</a><small id="copyStatus" role="status"></small></section></aside></div>
+<footer><span>Час за Києвом</span><a href="api/schedule.json">JSON API</a><a href="edit.html">Ручне виправлення</a><button id="refresh">Оновити дані</button></footer></main></body></html>

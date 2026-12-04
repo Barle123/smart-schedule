@@ -1,0 +1,12 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ручне виправлення · ПІ-262</title><link rel="stylesheet" href="schedule.css"><script src="edit.js" defer></script>
+<style>main.editor{max-width:720px}label{display:grid;gap:4px;font-size:1rem;color:var(--muted);margin:12px 0}input,select,textarea{font:inherit;width:100%;padding:8px;border:1px solid var(--edge);border-radius:8px;color:var(--ink);background:var(--soft)}textarea{font-family:monospace;height:175px}fieldset{border:0;padding:0;margin:0}.editor h1{font-size:2.3rem;margin:28px 0 16px}.editor p{margin-bottom:12px}button:disabled{opacity:.5}</style></head>
+<body><header class="top"><div class="shell topinner"><span class="brand">Smart Schedule</span><a href="./">До розкладу</a></div></header>
+<main class="shell editor"><h1>Ручне виправлення</h1><section class="panel"><p>Відкрийте актуальний файл <b>config/manual.json</b> зі свого проєкту. Форма підготує нову версію для завантаження в GitHub.</p>
+<label>Файл ручних виправлень <input type="file" id="file" accept="application/json,.json"></label><form id="form"><fieldset id="fields" disabled>
+<label>Дата для ПІ-262 <input type="date" id="date" required></label><label>Дія <select id="action"><option value="replace">Замінити або додати пару</option><option value="cancel">Скасувати пару</option><option value="bell">Змінити дзвінки пари</option><option value="move">Навчання за іншим днем</option><option value="off">Оголосити вихідний</option></select></label>
+<label id="pairBox">Номер пари <input type="number" id="pair" min="1" max="12" value="1" required></label>
+<div id="subjectBox"><label>Предмет <input id="subject" required></label><label>Викладач <input id="teacher"></label><label>Кабінет <input id="room"></label></div>
+<div id="bellBox" hidden><label>Початок <input type="time" id="start"></label><label>Кінець <input type="time" id="end"></label></div>
+<label id="weekdayBox" hidden>День основного розкладу <select id="weekday"><option value="1">Понеділок</option><option value="2">Вівторок</option><option value="3">Середа</option><option value="4">Четвер</option><option value="5">П’ятниця</option></select></label>
+<button>Додати до файлу</button></fieldset></form><label>Вміст оновленого файлу <textarea id="preview" readonly></textarea></label>
+<button id="download" disabled>Завантажити manual.json</button><p id="message" role="status"></p></section></main></body></html>
