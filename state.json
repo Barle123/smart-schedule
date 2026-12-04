@@ -38,8 +38,26 @@
         "https://t.me/replacements_xpk/895?single",
         "https://t.me/replacements_xpk/896?single"
       ],
-      "error": "Фото 1: Нечітка назва групи «ПІ-162»"
+      "verified": true,
+      "record": {
+        "source": "https://t.me/replacements_xpk/895",
+        "date": "2026-12-07",
+        "full": true,
+        "parity": "знаменник",
+        "lessons": {
+          "3": {
+            "as_planned": true,
+            "teacher": "Соломко",
+            "room": "243а"
+          },
+          "4": {
+            "as_planned": true,
+            "teacher": "Бурковська",
+            "room": "144а"
+          }
+        }
+      }
     }
   },
-  "last_contact": "2026-12-04T14:02:46+00:00"
+  "last_contact": "2026-12-04T17:36:18+00:00"
 }
