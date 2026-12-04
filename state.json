@@ -1,5 +1,5 @@
 {
-  "cursor": 893,
+  "cursor": 895,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -29,7 +29,17 @@
         ],
         "note": "четверті пари проводяться за розкладом 2 пари четверга (чисельник)"
       }
+    },
+    "895": {
+      "revision": "92837251a03e875d415a8104d807746fc463cc075689d3a3d2c4887e8a1d443f",
+      "source": "https://t.me/replacements_xpk/895",
+      "posted": "2026-12-04T13:32:02+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/895?single",
+        "https://t.me/replacements_xpk/896?single"
+      ],
+      "error": "Фото 1: Нечітка назва групи «ПІ-162»"
     }
   },
-  "last_contact": "2026-12-04T12:25:34+00:00"
+  "last_contact": "2026-12-04T13:59:15+00:00"
 }
