@@ -1,5 +1,5 @@
 {
-  "cursor": 895,
+  "cursor": 897,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -57,7 +57,17 @@
           }
         }
       }
+    },
+    "897": {
+      "revision": "18e7f52b23d204b006ed33396a5a9471cab0afe2e1e87321c45a05e343cec14f",
+      "source": "https://t.me/replacements_xpk/897",
+      "posted": "2026-12-07T13:58:15+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/897?single",
+        "https://t.me/replacements_xpk/898?single"
+      ],
+      "error": "Фото 1: Нечітка назва групи «кої; 252,» · Фото 2: Нечітка назва групи «,»"
     }
   },
-  "last_contact": "2026-12-07T04:32:49+00:00"
+  "last_contact": "2026-12-07T16:05:58+00:00"
 }
