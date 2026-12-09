@@ -1,5 +1,5 @@
 {
-  "cursor": 899,
+  "cursor": 901,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -77,7 +77,17 @@
         "https://t.me/replacements_xpk/900?single"
       ],
       "error": "Фото 1: Уточніть групу «щшІ-262» · Фото 2: Нечітка назва групи «ПЗ»"
+    },
+    "901": {
+      "revision": "98c853edd7c78c21bf289ce4b80d0611f459c886ebcdc0c1efbe07485bf14321",
+      "source": "https://t.me/replacements_xpk/901",
+      "posted": "2026-12-09T12:31:40+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/901?single",
+        "https://t.me/replacements_xpk/902?single"
+      ],
+      "error": "Фото 1: Нечіткий рядок групи ПІ-262: 7-8 Хімія · Фото 2: Нечітка назва групи «І»"
     }
   },
-  "last_contact": "2026-12-09T01:58:07+00:00"
+  "last_contact": "2026-12-09T14:24:49+00:00"
 }
