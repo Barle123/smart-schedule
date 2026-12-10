@@ -1,5 +1,5 @@
 {
-  "cursor": 901,
+  "cursor": 903,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -87,7 +87,16 @@
         "https://t.me/replacements_xpk/902?single"
       ],
       "error": "Фото 1: Нечіткий рядок групи ПІ-262: 7-8 Хімія · Фото 2: Нечітка назва групи «І»"
+    },
+    "903": {
+      "revision": "3e7f5f31f0e71d4ac3a8ba16d16a7f85095dd67f259a924ed1f4a1c4b71f5a34",
+      "source": "https://t.me/replacements_xpk/903",
+      "posted": "2026-12-10T11:44:21+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/903"
+      ],
+      "error": "Фото 1: Нечітка назва групи «5»"
     }
   },
-  "last_contact": "2026-12-10T05:10:05+00:00"
+  "last_contact": "2026-12-10T20:50:25+00:00"
 }
