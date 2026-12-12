@@ -1,5 +1,5 @@
 {
-  "cursor": 903,
+  "cursor": 905,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -96,7 +96,16 @@
         "https://t.me/replacements_xpk/903"
       ],
       "error": "Фото 1: Нечітка назва групи «5»"
+    },
+    "905": {
+      "revision": "f62b67e6eb245823c40c20c13b2e07b7625b20f23e24f6d9c24b04400e035739",
+      "source": "https://t.me/replacements_xpk/905",
+      "posted": "2026-12-11T11:58:04+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/905"
+      ],
+      "error": "Фото 1: Нечітка назва групи «дт-м2»"
     }
   },
-  "last_contact": "2026-12-11T10:41:01+00:00"
+  "last_contact": "2026-12-12T03:45:38+00:00"
 }
