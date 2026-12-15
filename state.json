@@ -1,5 +1,5 @@
 {
-  "cursor": 905,
+  "cursor": 908,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -105,7 +105,25 @@
         "https://t.me/replacements_xpk/905"
       ],
       "error": "Фото 1: Нечітка назва групи «дт-м2»"
+    },
+    "907": {
+      "revision": "76c7f5855bd773df649b046ce05055f1f7c224cabcd4a46b737cef40305a2cd2",
+      "source": "https://t.me/replacements_xpk/907",
+      "posted": "2026-12-14T12:04:01+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/907"
+      ],
+      "error": "Фото 1: Нечітка назва групи «ПІ-2»"
+    },
+    "908": {
+      "revision": "e7f30c147e904a48e5ac91902d025212ac240bc8e5b7f3a0f61dcebcea219b67",
+      "source": "https://t.me/replacements_xpk/908",
+      "posted": "2026-12-14T17:06:43+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/908"
+      ],
+      "error": "Фото 1: Не розпізнано межі шести колонок таблиці"
     }
   },
-  "last_contact": "2026-12-14T10:53:30+00:00"
+  "last_contact": "2026-12-15T08:07:18+00:00"
 }
