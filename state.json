@@ -1,5 +1,5 @@
 {
-  "cursor": 909,
+  "cursor": 910,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -132,7 +132,16 @@
         "https://t.me/replacements_xpk/909"
       ],
       "error": "Фото 1: Нечітка назва групи «кон,»"
+    },
+    "910": {
+      "revision": "5488fad28d72418e69d32610b2135eeaca5d56c92a51cda1532d9edc63e102cf",
+      "source": "https://t.me/replacements_xpk/910",
+      "posted": "2026-12-16T14:42:24+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/910"
+      ],
+      "error": "Фото 1: Нечітка назва групи «кою,»"
     }
   },
-  "last_contact": "2026-12-16T03:41:11+00:00"
+  "last_contact": "2026-12-16T14:52:54+00:00"
 }
