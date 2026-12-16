@@ -1,5 +1,5 @@
 {
-  "cursor": 908,
+  "cursor": 909,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -123,7 +123,16 @@
         "https://t.me/replacements_xpk/908"
       ],
       "error": "Фото 1: Не розпізнано межі шести колонок таблиці"
+    },
+    "909": {
+      "revision": "5a0d90eb4afcff1ad8403b3d4b05bb2eca8bb15ae9a001ab91b2c63fd7f18e68",
+      "source": "https://t.me/replacements_xpk/909",
+      "posted": "2026-12-15T10:54:37+00:00",
+      "photos": [
+        "https://t.me/replacements_xpk/909"
+      ],
+      "error": "Фото 1: Нечітка назва групи «кон,»"
     }
   },
-  "last_contact": "2026-12-15T08:07:18+00:00"
+  "last_contact": "2026-12-16T03:41:11+00:00"
 }
