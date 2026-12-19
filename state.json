@@ -1,5 +1,5 @@
 {
-  "cursor": 910,
+  "cursor": 911,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -141,7 +141,14 @@
         "https://t.me/replacements_xpk/910"
       ],
       "error": "Фото 1: Нечітка назва групи «кою,»"
+    },
+    "911": {
+      "revision": "5731147fdd34b4566f949ae862a3ccd2946b1826c779a3da5eaef689cd001423",
+      "source": "https://t.me/replacements_xpk/911",
+      "posted": "2026-12-19T15:27:49+00:00",
+      "photos": [],
+      "error": "Потрібна одна однозначна дата для всієї публікації"
     }
   },
-  "last_contact": "2026-12-19T13:38:57+00:00"
+  "last_contact": "2026-12-19T17:54:15+00:00"
 }
