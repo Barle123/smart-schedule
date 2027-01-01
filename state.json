@@ -1,5 +1,5 @@
 {
-  "cursor": 913,
+  "cursor": 914,
   "posts": {
     "893": {
       "revision": "4d74aa16f2eaddcd2f11fd3b70c1410a680f77cd8a66d55aa0083c19dd1a7d56",
@@ -162,7 +162,14 @@
       "posted": "2026-12-21T17:29:05+00:00",
       "photos": [],
       "error": "Потрібна одна однозначна дата для всієї публікації"
+    },
+    "914": {
+      "revision": "d2e1a5c316b2aa20aefc86ed6aed3fb50869df1d7072b75815aa0668b6ce3344",
+      "source": "https://t.me/replacements_xpk/914",
+      "posted": "2026-12-31T22:04:29+00:00",
+      "photos": [],
+      "error": "Потрібна одна однозначна дата для всієї публікації"
     }
   },
-  "last_contact": "2026-12-31T21:56:40+00:00"
+  "last_contact": "2027-01-01T02:27:14+00:00"
 }
